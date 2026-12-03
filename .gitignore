@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-server/
+webroot/
+demo/
+*.mp4
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
